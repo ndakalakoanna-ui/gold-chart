@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101722">
+  <title>Gold Chart</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="https://unpkg.com/lightweight-charts@4.2.3/dist/lightweight-charts.standalone.production.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-icon">GC</div>
+      <div>
+        <h1>GOLD CHART</h1>
+        <p>MACROECONOMIC INTELLIGENCE</p>
+      </div>
+    </div>
+    <div class="status"><span></span> HISTORICAL DATA</div>
+  </header>
+
+  <main>
+    <section class="intro">
+      <p class="eyebrow">MARKET RELATIONSHIP MONITOR</p>
+      <h2>Dollar Index <span>vs</span> Real Yields</h2>
+      <p class="description">
+        US Broad Trade-Weighted Dollar Index and 10-Year TIPS Real Yield.
+      </p>
+    </section>
+
+    <section class="controls">
+      <div class="control">
+        <label for="method">CHART METHOD</label>
+        <select id="method">
+          <option value="base_100">Base-100 comparison</option>
+          <option value="dual_axis">Dual-axis original values</option>
+          <option value="z_score_full">Full-history Z-score</option>
+          <option value="z_score_rolling">Rolling 252 Z-score</option>
+        </select>
+      </div>
+      <div class="control">
+        <label for="range">DATE RANGE</label>
+        <select id="range">
+          <option value="1M">1 month</option>
+          <option value="3M">3 months</option>
+          <option value="6M">6 months</option>
+          <option value="1Y">1 year</option>
+          <option value="5Y">5 years</option>
+          <option value="MAX" selected>Maximum history</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="chart-card">
+      <div class="chart-heading">
+        <div>
+          <h3 id="chart-title">Base-100 comparison</h3>
+          <p id="chart-subtitle">Baseline: 03 January 2006 = 100</p>
+        </div>
+        <div class="live-label">FRED HISTORY</div>
+      </div>
+      <div id="chart"></div>
+      <div class="legend">
+        <span><i class="dot dollar"></i> Dollar index</span>
+        <span><i class="dot tips"></i> 10Y TIPS real yield</span>
+      </div>
+    </section>
+
+    <section class="metrics">
+      <div class="metric">
+        <p>DOLLAR INDEX</p>
+        <strong id="dollar-value">—</strong>
+        <small id="dollar-label">DTWEXBGS</small>
+      </div>
+      <div class="metric">
+        <p>10Y TIPS REAL YIELD</p>
+        <strong id="tips-value">—</strong>
+        <small id="tips-label">DFII10</small>
+      </div>
+    </section>
+
+    <section class="data-info">
+      <div><span>FIRST COMMON DATE</span><strong id="start-date">—</strong></div>
+      <div><span>LATEST COMMON DATE</span><strong id="end-date">—</strong></div>
+      <div><span>OBSERVATIONS</span><strong id="count">—</strong></div>
+    </section>
+
+    <p class="notice" id="notice">
+      Source: Federal Reserve Bank of St. Louis, FRED.
+      DTWEXBGS is not ICE DXY. Historical observations are not live quotes.
+    </p>
+  </main>
+
+  <footer>GOLD CHART · PERSONAL RESEARCH PROJECT</footer>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+<script src="/telegram.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

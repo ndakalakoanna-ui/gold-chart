@@ -1,0 +1,36 @@
+{
+    "project": "Gold Chart",
+    "generated_at_utc": "2026-12-05T22:20:54.442423+00:00",
+    "observations": 5197,
+    "start_date": "2006-01-03",
+    "end_date": "2026-11-27",
+    "baseline_date": "2006-01-03",
+    "baseline_values": {
+        "DTWEXBGS": 100.7558,
+        "DFII10": 2.03
+    },
+    "latest_common_values": {
+        "date": "2026-11-27",
+        "DTWEXBGS": 123.9881,
+        "DFII10": 2.79
+    },
+    "base_100_latest": {
+        "DTWEXBGS": 123.05802743,
+        "DFII10": 137.43842365
+    },
+    "full_history_zscore_latest": {
+        "DTWEXBGS": 1.40099077,
+        "DFII10": 1.84539077
+    },
+    "rolling_window_observations": 252,
+    "rolling_standard_deviation": "population (ddof=0)",
+    "full_history_standard_deviation": "population (ddof=0)",
+    "negative_tips_observations": 949,
+    "zero_tips_observations": 15,
+    "warnings": [
+        "DFII10 Base-100 is a ratio of yield levels, not an investment return.",
+        "Z-scores describe relative statistical position, not direction or causation.",
+        "Rolling Z-scores use the current observation and previous observations.",
+        "Only dates with actual observations for both indicators are included."
+    ]
+}

@@ -1,0 +1,10 @@
+config/telegram_bot_token.txt
+.env
+.env.*
+*.db
+*.sqlite
+*.sqlite3
+__pycache__/
+*.pyc
+*.log
+.DS_Store
